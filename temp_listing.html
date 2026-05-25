@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-dim": "#dadad4",
+                      "surface-tint": "#785a1a",
+                      "error": "#a73b21",
+                      "secondary-container": "#f9dcdc",
+                      "on-surface": "#31332f",
+                      "primary-dim": "#6b4e0e",
+                      "on-error-container": "#6e1400",
+                      "on-primary-fixed-variant": "#6c500f",
+                      "on-background": "#31332f",
+                      "secondary-dim": "#634e4e",
+                      "on-secondary": "#fff7f6",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface-variant": "#5e605b",
+                      "tertiary-fixed": "#fcefe0",
+                      "inverse-primary": "#fbd185",
+                      "on-tertiary-fixed": "#4f473c",
+                      "surface-variant": "#e3e3dc",
+                      "tertiary-fixed-dim": "#eee0d2",
+                      "on-secondary-fixed-variant": "#6c5657",
+                      "surface-container-highest": "#e3e3dc",
+                      "on-tertiary-fixed-variant": "#6c6358",
+                      "tertiary-container": "#fcefe0",
+                      "tertiary": "#675e53",
+                      "on-primary": "#fff8f1",
+                      "surface-bright": "#fbf9f5",
+                      "error-container": "#fd795a",
+                      "on-primary-fixed": "#4a3400",
+                      "outline": "#7a7b76",
+                      "on-secondary-fixed": "#4e3b3b",
+                      "surface-container": "#efeee9",
+                      "primary-container": "#fbd185",
+                      "surface-container-high": "#e9e8e3",
+                      "primary": "#785a1a",
+                      "on-error": "#fff7f6",
+                      "primary-fixed": "#fbd185",
+                      "primary-fixed-dim": "#ecc479",
+                      "surface": "#fbf9f5",
+                      "inverse-on-surface": "#9e9d99",
+                      "tertiary-dim": "#5a5247",
+                      "background": "#fbf9f5",
+                      "on-primary-container": "#624604",
+                      "secondary-fixed-dim": "#eacece",
+                      "inverse-surface": "#0e0e0d",
+                      "on-tertiary": "#fff8f2",
+                      "error-dim": "#791903",
+                      "surface-container-low": "#f5f4ef",
+                      "on-secondary-container": "#614d4d",
+                      "on-tertiary-container": "#62594e",
+                      "secondary": "#6f5a5a",
+                      "secondary-fixed": "#f9dcdc",
+                      "outline-variant": "#b2b2ad"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Plus Jakarta Sans"],
+                      "body": ["Manrope"],
+                      "label": ["Manrope"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #fbf9f5;
+            color: #31332f;
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @media (min-width: 768px) {
+            .editorial-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        @media (min-width: 1024px) {
+            .editorial-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface selection:bg-secondary-container">
+<!-- TopAppBar -->
+<header class="bg-[#fbf9f5]/70 dark:bg-[#31332f]/70 backdrop-blur-xl docked full-width top-0 sticky z-50 flex justify-between items-center px-6 py-4 w-full">
+<button class="text-[#785a1a] dark:text-[#C5A059] hover:opacity-80 transition-opacity scale-95 duration-300">
+<span class="material-symbols-outlined !font-light">arrow_back_ios_new</span>
+</button>
+<h1 class="text-[#785a1a] dark:text-[#C5A059] font-['Plus_Jakarta_Sans'] tracking-[-0.02em] font-bold text-xl uppercase">Sahama Fashion</h1>
+<button class="text-[#785a1a] dark:text-[#C5A059] hover:opacity-80 transition-opacity scale-95 duration-300">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<main class="max-w-7xl mx-auto px-4 md:px-8 py-8">
+<!-- Search & Filter Controls -->
+<section class="mb-12 space-y-6">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="relative flex-grow max-w-xl">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-outline material-symbols-outlined">search</span>
+<input class="w-full pl-12 pr-4 py-3 bg-surface-container-highest border-none rounded-xl focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all placeholder:text-outline-variant font-body" placeholder="Search our collection..." type="text"/>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-2 px-5 py-3 bg-surface-container-lowest rounded-xl text-on-surface hover:bg-surface-container transition-colors font-label font-bold text-xs tracking-widest uppercase">
+<span class="material-symbols-outlined text-sm">tune</span>
+                        Filter
+                    </button>
+<button class="flex items-center gap-2 px-5 py-3 bg-surface-container-lowest rounded-xl text-on-surface hover:bg-surface-container transition-colors font-label font-bold text-xs tracking-widest uppercase">
+                        Sort
+                        <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Category Chips -->
+<div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
+<button class="whitespace-nowrap px-6 py-2 bg-secondary-container text-primary rounded-full font-label font-bold text-[10px] uppercase tracking-widest">All Items</button>
+<button class="whitespace-nowrap px-6 py-2 bg-surface-container-lowest text-on-surface-variant hover:bg-secondary-container hover:text-primary transition-all rounded-full font-label font-bold text-[10px] uppercase tracking-widest">Dresses</button>
+<button class="whitespace-nowrap px-6 py-2 bg-surface-container-lowest text-on-surface-variant hover:bg-secondary-container hover:text-primary transition-all rounded-full font-label font-bold text-[10px] uppercase tracking-widest">Skirts</button>
+<button class="whitespace-nowrap px-6 py-2 bg-surface-container-lowest text-on-surface-variant hover:bg-secondary-container hover:text-primary transition-all rounded-full font-label font-bold text-[10px] uppercase tracking-widest">Heels</button>
+<button class="whitespace-nowrap px-6 py-2 bg-surface-container-lowest text-on-surface-variant hover:bg-secondary-container hover:text-primary transition-all rounded-full font-label font-bold text-[10px] uppercase tracking-widest">Jewelry</button>
+<button class="whitespace-nowrap px-6 py-2 bg-surface-container-lowest text-on-surface-variant hover:bg-secondary-container hover:text-primary transition-all rounded-full font-label font-bold text-[10px] uppercase tracking-widest">Denim</button>
+</div>
+</section>
+<!-- Product Grid -->
+<div class="editorial-grid gap-x-6 gap-y-12">
+<!-- Product Card 1 -->
+<article class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="minimalist portrait of a woman in a flowing silk emerald green evening gown against a soft beige studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3kOnctKu8X2jHXaCrPrdmO2xf-2UTLdlnNDLgxTBRO3i1tHyxOzYjTX6ZvzyGpCe8pPvYfV1aQ9x3gLGoML1G8rPcfq_gQ8FGndEKZf30SDNLqxxHEKyjtyFXrlnLCsxRgFfs4XpTokUQjL9uhWMG2K5Hg2bZkRTUHgupCbnGTuMkdY9gJxDQe7oWJRa69i4RbW6uFrqJWWP-BQgpkmMa3JoX_Xdf7lbEXqyDevAcqKiVHrrgLhPGR4651Q_xSFogI01JmAx4unI"/>
+<button class="absolute top-4 right-4 w-10 h-10 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary text-xl">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Emerald Silk Wrap Dress</h3>
+<p class="font-headline font-bold text-primary">Rs. 12,990</p>
+</div>
+</article>
+<!-- Product Card 2 (Asymmetric shift) -->
+<article class="group mt-8 lg:mt-0">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="close-up of luxury gold layered necklaces on a woman wearing a simple white linen shirt with soft warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQUpkp0o0br3lrC2jt6ijrsdj1YtCMnqDC_TwQ0TAGpVcQv8e2dnH9of1wIXebY5Yq-pKfLAsbW5tR4GQy8AjLyjGgjfm4DcuwEhvBVFK5Hp5s5fnIDSPMMzN0QKNW9Wjq34oK96hz7q_UNBIj4EI4xfC0YZhMjgQ8siVYIJpePdWHG-afYpGPXsEXUsDsoK_2cucrNVYZMsfGGA7BbQ0NwaXrtoPsmNGJIiJnL8QX5BjQ_2btWrWPd77LpaNXtZK05cYJS6tp5cM"/>
+<button class="absolute top-4 right-4 w-10 h-10 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary text-xl">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">24k Gold Layered Heirloom</h3>
+<p class="font-headline font-bold text-primary">Rs. 4,500</p>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="elegant nude pointed-toe stilettos on a reflective white surface with sharp geometric shadows and high fashion lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAl6YlwHRlVJK_A9ap0HLvo_x9Ui3Y3e7ck2QG6MW5J0zUEki_L3YpsBeS6e-ACdOBkKAPkIeCAvKTSXbtoUlq7uqTapFl8jJn5VUnRgbEzb2ndoTfUR6aF_jZQKjnq_kyPzF0kO-eSle6Hmhmd2dkKezw32MWPChouKQ6jdzac68ECL7XnFwC_se3Igw8jKXxX9xPVzo78MFyMRsJL5Xlh-efTVOo-W22x2UAibtlLCqaWNWi2grNuSbg81wiaKSrpjiYKiloyz0"/>
+<button class="absolute top-4 right-4 w-10 h-10 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary text-xl">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Nude Sculptural Heels</h3>
+<p class="font-headline font-bold text-primary">Rs. 8,990</p>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="group mt-12 lg:mt-0">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="well-fitted high-waisted vintage blue jeans paired with a simple black crop top in an airy minimalist loft setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaLwwF1nIBpOQQD2NGD6kdBvxpYZyrmAWXf67hOJCvah4tSk-v_OyvG8Ql1puUkHyeUVcbGgux2C58nB4YK9pkbjOs3c_pte73XUvG8_eGeuRTg2-unV8qlXD3A87UqMtqfHpCoJ4Gix9ESEohFMHhnJDW1ioDO4oOPXLVfL750eJTf2STXy8NmwL9GhV-6Lj2TxeMI3cgKR2lsVIGBl0Deac3lBGWVNQ-f2bqMXyEjvk7Zv-fnZSphw4HUvFwWT4h8iAV-7ggPqc"/>
+<button class="absolute top-4 right-4 w-10 h-10 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary text-xl">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Vintage High-Rise Straight</h3>
+<p class="font-headline font-bold text-primary">Rs. 6,250</p>
+</div>
+</article>
+<!-- Product Card 5 -->
+<article class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="detail shot of a structured black leather handbag with gold hardware resting on an oak bench with soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6dfI2bvtv11s8dfE4VYwLCVfL3Ghy-kmQM-pwm6uwJnLSoaEIcLvBwe1wAjdxTEm1SedMRWYYP8UhigxfrseLJIeuoUeF22_LQnRHlKtOYYTlC1xNuAGtUKwDnHGQbbDbld-GlB6i68fvgAaZTiJvsEXNbDCepOO_dR66P63lro0Z5kT_Txw-sMJ0l7Sqiryn-7qNUZzts9iUlXW7Gyn6q2oDNse4fESnBSESoq1EpkYhlN7_ZqB-rbZEHAZacLXnD-LXh4Hj7cI"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Midnight Croc Mini Bag</h3>
+<p class="font-headline font-bold text-primary">Rs. 11,200</p>
+</div>
+</article>
+<!-- Product Card 6 -->
+<article class="group mt-4 lg:mt-0">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="woman in a white pleated midi skirt and oversized knit sweater walking through a sun-drenched cobblestone street" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPRZRbszHT4BljiQDJ8ynpL5AGV89UJw1ubAfkZeWG5AtjP7RIpWEICCmxdoMfVwbssanoYMgzI42T54IlZSV4ZsKes-0-O3xLn2FlPhm9Y_7fM1KIVPCPQctLy37xHgTTYiro_G_tcxKJJp7h-5yX5nYGGGtQCPfGR5TAZzmg83cEaplMG10_-Mapyt7IB76imNml-p386uA6ILvvTAjY4txeXIDW_cuI9QQEHFdDQ1U8if8gzcd9X0oWVqC5HQ2rO1vcy8P2Ilk"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Pleated Ivory Midi Skirt</h3>
+<p class="font-headline font-bold text-primary">Rs. 5,800</p>
+</div>
+</article>
+<!-- Product Card 7 -->
+<article class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="moody high fashion shot of a model wearing an oversized charcoal wool coat and chunky boots against a concrete wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxRJI-ONjIvHhF4wzfEQPn7Vss9jFv1jCyF-FU6PJlofHK-CT2vFaqSAFIeAXn0NDFZLR5JoL7sgjNg8qiaHT9pxPnEbTm2eo_SKOh-vskGAptynOIsLb57527Gq6UKyxFqCi8FTt2KCfoXEqXCAsmu6QLrzEVbX7qHK2DG4XDApQrCmuew_sl6AL-YdgwNTEfTPLPThNAKqnWWP4vkQFn_xJvdHiA0NoLzK-Ggnf52irM9eIa__UiNTDr3sYPSFg3YQSgctJhLlo"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Oversized Wool Blend Coat</h3>
+<p class="font-headline font-bold text-primary">Rs. 18,900</p>
+</div>
+</article>
+<!-- Product Card 8 -->
+<article class="group mt-10 lg:mt-0">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="glamorous portrait of a woman wearing diamond drop earrings and a black velvet dress with soft cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb_nNBP0oANATHXmasmHklIXcQ5MZZ62SXie4teuOh1Sg5csi3fEKnodx5WbPFHkzx9THGy60C8go7lU0gkseWVqv_dqNOyXbe-3iMIwrbRx0FlB3Cc4lQd1vPKWtFrUqRi8Rf90dzzg-Vopw86zIlBYh_mR0kRk7bkyCmptW9EbT4r6Rwk6NLf1aqCF1YnobW_xerkmYK0o09AvuNKg2z9wvD7WMoQi9P1e6VUU_-6wTnNYZDewD6SYx6Dw0giA8b2npEVdkWLs4"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Crystal Raindrop Earrings</h3>
+<p class="font-headline font-bold text-primary">Rs. 3,450</p>
+</div>
+</article>
+<!-- Product Card 9 -->
+<article class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="bohemian floral maxi dress with ruffle details displayed against a weathered wooden door in golden hour light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClwu4tlQ_LXCClbs88Xfuc1Gi9DcnP4yt8hTokkGmykKa9mBXke63ONp339GRDMFWcmDnioe9I2KFghCpihxQR0DB1w9kC2UYOjPblPhcQDcNPPspumKt8ePalct31WAyjXdHvP6Qc0y4703D6vBgPHbBBKio3uQP5vpn89lfdfNQSEa-tKRM-Oaa-fxh9GjTgL5Rtbr6Gn9M2xEK6_GHQudjwS519xUYR9bwU2_kbGtTbcByaI1IAAcudvTPehCePh7jyiyRkydE"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Gardenia Floral Maxi</h3>
+<p class="font-headline font-bold text-primary">Rs. 9,800</p>
+</div>
+</article>
+<!-- Product Card 10 -->
+<article class="group mt-6 lg:mt-0">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="pair of premium white leather sneakers with gold foil logo details on a marble pedestal with soft neutral lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlllIup20CyBop-shscGZaKyo4DJwEEZFYJJ5J_Xd0cmFnKBBs83_lHTVKrmWAO0OJk3ePX6OSxPi1L1aCvsXekZR59FZvabQdQoC6BzJM2eqrd-kCA6dS-VF7YC0aqrkIIAuZD_MiWSj4c3UFchI_3GuB678UYYPw0t0fLIC9-UEr5VOS-wAWd6irU8EPs71ViZtJI0LOCHYpn2uQzkjuFlBQmGw2vzzoYp805AxgUSbAqLWoellsr-5s8WaI9lIc9F6L2V3a_UQ"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Lunar White Leather Trainers</h3>
+<p class="font-headline font-bold text-primary">Rs. 7,500</p>
+</div>
+</article>
+<!-- Product Card 11 -->
+<article class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="close-up of a classic gold watch with a white face and brown leather strap on a wrist in soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwirQ-81OzdNNa4_PyA2ikEzrsEYTG0Fpn-AK8U97RHPLyM3z_7uWAbEgcmsPM9EITdn4kbxBXLkRglUYbcuqrbu2d9ci6AxBbeznf2XSOJpEQTGne2SgBFBe1GLohPiP2gQFabsrYSCpgYJrMjR8cuQO3NHMaEdiyg1_GObcweYKslkYWCK9y3PsEhcNx4W8NYra8YCgp52NpGefEmcyIvzVutD-TE80dP_YsbGFa7T9w85jUw-eaoWvV-K1K7VUr5zskj7aaSyE"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Classic Horizon Timepiece</h3>
+<p class="font-headline font-bold text-primary">Rs. 14,200</p>
+</div>
+</article>
+<!-- Product Card 12 -->
+<article class="group mt-16 lg:mt-0">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="model wearing a tailored beige blazer over a silk slip dress walking through a modern glass architecture building" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-Xm2Ww3J-P4_mG1lnCFW27m_zzb55JSdvqhL4eOAbYXjWfJkgwwW-hqu-_n146Liu6EHIEDELIo2RWMFi90R1WeXXLHcc-_-3bAFiZ5hgMBIlTjvirztTXcAyTLyPV26m97s5VuVhaWJYNZRdvs3C93ybrWmASmWCYPu1ZAGY33ZLhoR7ON4HeJi0GpqdCW6D1bTXmB86QJTL4QQhCp6SPya9K9r2elVopZx3Efh1THOZRjbeDAFqONBlPhjlAyQPzdKN2Xjflx8"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Sand Tailored Blazer</h3>
+<p class="font-headline font-bold text-primary">Rs. 13,500</p>
+</div>
+</article>
+<!-- Continuing with more products to reach 20+ -->
+<article class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="ethereal shot of a white lace wedding guest dress hanging in front of a sunlit window with dust motes in the air" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkLw95QF4oaQSoAfaUsw3hxOAnOfG6Kv0QWMBaZsY82gp4cFLH7fxjqIrXaVy0N3mT5A-BE-PFL9kKyRDROAJA4AUhDuXYnc-WKVB-YZ3OvQPBhLsPB_frMma97cYh5Xn8Nsjh_dmwzhCaYW_SS0h_v5K2ZEZxGmq_mTDhdjJCxJDW-41oVYKSUuB1_hQO4kFuZccQl6kPXONpxZ3SHNsHdTsqWChDntG4jXjU5_uAZNZVR_xiEPQSa9fWtPTYCa5lXU4pdO-MafA"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Aria Lace Cocktail Dress</h3>
+<p class="font-headline font-bold text-primary">Rs. 15,990</p>
+</div>
+</article>
+<article class="group mt-4">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="trendy lavender knit sweater flat lay on a white bed with a magazine and a cup of coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_OUR4hmUSPHVmVW74Bg_OpDSnnINBhHWurEAhqZJxAATpoXI-O-wS6M3nxyBoko2Go5vxd1fO4QFg9-KLEqBxzByzzcSy2MqPvp4WB9yOen9c5TuY4VUZ6lHksRwc_RyF0eDyGOjdsnpwRvGsOOzU2hQquGrvVYaHIOu3NPrhkmbtrKg6GshYCunY-PGzWDfHfAwIvTKl9B8e0bkbpmoOMdvFNU8psczWsCsRA1RfQlR98ZbfdbWm2botUfsR5zSAsEMpGiiyA4o"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Soft Lavender Knit</h3>
+<p class="font-headline font-bold text-primary">Rs. 4,900</p>
+</div>
+</article>
+<article class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="sleek high-waisted black trousers on a model paired with a gold belt and a tucked-in satin blouse" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCepy7e6lzBY4_3PJMtzkEpBdJma-9HJIys5Yic3rDJxoMDc3W0-Wl4PZ77JpC8eR1uzhgHJchgLcdgffNowAvM984Jj-lSqZi7JJxP3FkxTLTcPvfFKay7Heg-TvbCLeAo1qMxLVUn1XXWkLxEmJZFngBM9-j8z8pbVsIKetpY_ozuXFK9uIP1zIT5AOVJhjggyiloy2xhDTbpbjMPIsz37xA93lUZ2HGTwfG24eV_ZUY2KrtITO7SZWaixvrZelyRhPomzq2YBcQ"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Evening Satin Trousers</h3>
+<p class="font-headline font-bold text-primary">Rs. 7,800</p>
+</div>
+</article>
+<article class="group mt-12">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="two black basic cotton t-shirts neatly folded on a minimal wooden table with a small succulent plant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTVaLOzzlKl8_glS4A7BzxKQpeIQujpnhenFwOKY3dTXCnfs5c7JbM71Qqj5eCmgfG76AI6MrYV8bE9mBj4De1-vcTDMOZjWl4Ld-kdEmWOpySy09fG-Ngk6Vr5iRMiujQReP0cCb5Mvig1Ba1lL6Wt5BaMm7IWCCD1e-bmr-PsO29PpGGcKZ1tWT67shwRrBKGb1NyWpwyDqEEb4qVeJ_2Vuz-xlvOcdBh3ZaEfk1_3BpkaIe9XLq-vfEDzucKTzs3pyuK_IPfQw"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Organic Cotton Tee Duo</h3>
+<p class="font-headline font-bold text-primary">Rs. 3,200</p>
+</div>
+</article>
+<article class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="fashionable woman wearing a wide-brimmed straw hat and linen dress at a sunlit beach resort" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3cmcMnDMDArLyUI9gXP2hACJX3DpU2O0N59UOhy0HMsoZWwaU094y-N--ZZqYhy4elPSJvyy9ZBpltwJRfRhG6irBEpM1bXT1zjSWskS7vOe-cmDdFkvqqp-aMFpmnLm28g5q2-XL5iBEIYa5G2-1mMOC9N3XXRSCesj9SVLz35zB3sf4tBPV492wSFvQ5tCvzLiyWtkTLJShL159xY13cq5PsfP0lEcH18TRG1dtxfxLepwH6xAo4cs4dKcKO28G1y9YSgBNdKQ"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Riviera Sun Hat</h3>
+<p class="font-headline font-bold text-primary">Rs. 2,800</p>
+</div>
+</article>
+<article class="group mt-6">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="close-up of raw indigo denim jeans with copper rivets and detailed stitching on a dark wood background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIru_THMlqLH3wTrUYYbx6YYxocaq8-XJpPwAI9KsPm6wwjzPNVeVrP3lNu-1B4KTMFPkpfdfhfLlglLrNU4ZQcvqyb_LEn9eZA2k0nlkr4CI_xWIVXccOAdVVqVZ7HMs5NG9K77NPEZgR8EFN2nF7g2h1CJxwwAKQlVhfeow1ounUFYpJZleRPMOF2ykyAsU7ANH2h09blZDpZTYzKrzPg5eu-jwRXPheuoaWijBF5rGfQn7yqIipCeRUICgCmugBK8p7eqEoSpo"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Raw Indigo Selvedge Denim</h3>
+<p class="font-headline font-bold text-primary">Rs. 9,500</p>
+</div>
+</article>
+<article class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="selection of luxury makeup and skincare items arranged artistically on a white vanity with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7dYaRawYfUMm1zKpsWM3bYC5RyOZvC0lYyv0brmEzn5x9Z3eU2rFr5pA_8w924ocT4GOrBQT5SgPey3w2qkU2M5U8Woc_dwyhW3sBZN3cN3Mq_wAy2gI46ANDdhKc6q-8uObw8VSvScupogbr9CClImBiRaIuB195WK3L-1cBD3ZrWaBZYZul2ym06qbtoU6Yj_HYJ1O1xi-HD45m7WtqVv8FuX58O2ScrFZDFG02JjJKRPs9LceO6FBYCmMCAXidiXEsZ3iqenc"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Luminous Glow Kit</h3>
+<p class="font-headline font-bold text-primary">Rs. 5,400</p>
+</div>
+</article>
+<article class="group mt-2">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="collection of colorful clothing hanging on a minimalist white rack in a brightly lit boutique store" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBojTaPQelgGVEFeoWOwNiCe9YLReBMkCNqvzJJtMSfeClr3M8f78Gh8xDKmT-lAJNJLLlMeeSp0UH02feNBmab7NiumpvkzGhWjs2IEzXFOvxiro9UQ8MdcXiPJJpNJXn4vDXstNNI7uku0cbwOyXd1OYELl0W-M2j6oO4jfDa8HVyMYMkv6zA1b-Lv89tJmS64PiLXzjEgABQL-UdVTgW_u4GFt9pKnokF7G2ZQyFudiJbQ-VmkODjUeyTSTQeQU2oDBdo_YaGA0"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-body text-sm font-medium text-on-surface">Summer Capsule Collection</h3>
+<p class="font-headline font-bold text-primary">Rs. 25,000</p>
+</div>
+</article>
+</div>
+<!-- Load More Section -->
+<div class="mt-20 flex flex-col items-center">
+<p class="font-label text-xs text-outline-variant tracking-widest uppercase mb-6">Showing 20 of 142 items</p>
+<button class="px-10 py-4 bg-primary text-on-primary rounded-xl font-headline font-bold tracking-tight hover:opacity-90 transition-opacity">Explore More</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<!-- Contextual FAB (Hidden on listing per instructions, but kept as reference for system capability) -->
+<!-- Suppressed for listing screen as per 'Contextual FAB Suppression' rules -->
+</body></html>

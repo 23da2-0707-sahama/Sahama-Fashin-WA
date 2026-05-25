@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "474639169817",
+    "project_id": "sahama-fashion",
+    "storage_bucket": "sahama-fashion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474639169817:android:410bd18353ee649d7eed88",
+        "android_client_info": {
+          "package_name": "com.example.sahama_fashion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATOzUGLV3dLuqNdMk-Qi4SVwNasXb6T_Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
